@@ -1,0 +1,31 @@
+{
+  "name": "e-mart",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@preact/compat": "^18.3.1",
+    "@reduxjs/toolkit": "^2.11.0",
+    "@tailwindcss/postcss": "^4.1.17",
+    "@types/mockjs": "^1.0.10",
+    "autoprefixer": "^10.4.22",
+    "mockjs": "^1.1.0",
+    "postcss": "^8.5.6",
+    "preact": "^10.27.2",
+    "preact-context": "^1.1.4",
+    "preact-redux": "^2.1.0",
+    "preact-router": "^4.1.2",
+    "tailwindcss": "^4.1.17"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.2",
+    "@types/node": "^24.10.1",
+    "typescript": "~5.9.3",
+    "vite": "^4.4.9"
+  }
+}
